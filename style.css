@@ -1,0 +1,11 @@
+/* Mobile device First Default*/
+body{background-color: black;}
+/* Break point for Tablet device min-width 481px*/
+@media(min-width: 481px)       
+{body{background-color: #4B0082;}}
+/* Break point for Laptop min-width 769px */
+@media (min-width: 769px )
+{body {background-color: #003366 ;}}
+/* Break point for Computer or Large devices min-width 1025px*/
+@media (min-width: 1025px )
+{body {background-color: #2C2C2C;}}
